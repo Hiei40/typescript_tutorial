@@ -163,3 +163,7 @@ constructor(name:string){
 
 const person = new Engineer("mohamed");
 console.log(person.getname());
+
+
+
+//
